@@ -27,10 +27,6 @@ public final class RippleAddress: Address {
         return TWStringNSString(TWRippleAddressDescription(rawValue))
     }
 
-    public var keyHash: Data {
-        return TWDataNSData(TWRippleAddressKeyHash(rawValue))
-    }
-
     let rawValue: OpaquePointer
 
     init(rawValue: OpaquePointer) {
